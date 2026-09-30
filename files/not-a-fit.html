@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Let's talk anyway — [YOUR NAME]</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="index.html">Meteor Services<span>Licensed insurance agent</span></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="medicare.html">Medicare</a>
+      <a href="health.html">Health insurance</a>
+      <a href="life.html">Life &amp; final expense</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="header-phone" href="tel:+15555550100">(555) 555-0100</a>
+  </div>
+</header>
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">One moment</p>
+      <h1 id="headline">I'm probably not your best option &mdash; but here's who is.</h1>
+      <p class="lede" id="reason">Based on your answers, I'm not able to help
+      with your situation right now. That's usually about where you live, timing,
+      or the type of coverage you need. It isn't a reflection of anything on your
+      end.</p>
+      <p>Call me anyway if you'd like a pointer in the right direction. I'd
+      rather spend five minutes sending you somewhere useful than have you start
+      over from scratch.</p>
+    </div>
+  </section>
+
+  <section class="callout">
+    <div class="wrap">
+      <p class="eyebrow">Call me anyway</p>
+      <a class="callout-number" href="tel:+15555550100">(555) 555-0100</a>
+      <p class="callout-hours">[Monday to Friday, 9am to 6pm. Saturdays by appointment.]</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:3.5rem">
+    <div class="wrap">
+      <h2 style="margin-top:0">Other places worth trying</h2>
+      <ul class="checklist">
+        <li><strong>Medicare questions:</strong>
+        <a href="tel:+18006334227">1-800-MEDICARE</a> (1-800-633-4227), 24 hours a day</li>
+        <li><strong>Free, unbiased Medicare counseling:</strong> your State Health
+        Insurance Assistance Program, <a href="https://www.shiphelp.org">shiphelp.org</a></li>
+        <li><strong>Marketplace coverage:</strong>
+        <a href="https://www.healthcare.gov">HealthCare.gov</a> or
+        <a href="tel:+18003182596">1-800-318-2596</a></li>
+      </ul>
+      <div class="btn-row">
+        <a class="btn btn-quiet" href="index.html">Back to the beginning</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-name">[YOUR NAME], [AGENCY NAME]</p>
+    <p>
+      <a href="tel:+15555550100">(555) 555-0100</a> &middot;
+      <a href="mailto:you@yourdomain.com">you@yourdomain.com</a><br>
+      [STREET ADDRESS], [CITY, STATE ZIP]
+    </p>
+    <p class="legal">
+      [YOUR NAME] is a licensed insurance agent. Licensed in [STATES]. NPN [NUMBER].
+    </p>
+    <p class="legal">
+      Not affiliated with or endorsed by the United States government or the
+      federal Medicare program. &middot; <a href="privacy.html">Privacy policy</a>
+    </p>
+  </div>
+</footer>
+
+<a class="call-bar" href="tel:+15555550100">Call (555) 555-0100</a>
+<script>
+var REASONS = {
+  area: {
+    h: "I'm not licensed where you live.",
+    p: "I can only help people in [STATES]. Everything else about your situation may be a fine fit \u2014 I just can't advise you outside the states I'm licensed in."
+  },
+  under65: {
+    h: "Medicare isn't the right door for you yet.",
+    p: "Medicare generally starts at 65. If you need coverage before then, marketplace health insurance is almost certainly what you're looking for, and I can help with that."
+  },
+  medicare: {
+    h: "It sounds like you're already on Medicare.",
+    p: "If you're on Medicare, marketplace plans aren't the right fit \u2014 but my Medicare page is."
+  },
+  timing: {
+    h: "You may need to wait for Open Enrollment.",
+    p: "Marketplace coverage is generally only available during Open Enrollment unless you've had a qualifying life event. Call me and I'll check whether anything in your situation counts \u2014 people are often eligible without realizing it."
+  },
+  age: {
+    h: "This one I probably can't place.",
+    p: "Most carriers I work with stop issuing new policies above a certain age. Call me anyway \u2014 there are a few options left, and I'd rather tell you honestly on the phone."
+  }
+};
+var why = new URLSearchParams(location.search).get("why");
+if (why && REASONS[why]) {
+  document.getElementById("headline").textContent = REASONS[why].h;
+  document.getElementById("reason").textContent = REASONS[why].p;
+}
+</script>
+</body>
+</html>

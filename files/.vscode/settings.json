@@ -1,0 +1,42 @@
+{
+  "// ---": "Editing prose, not just code. Wrap lines instead of scrolling sideways.",
+  "editor.wordWrap": "on",
+  "editor.tabSize": 2,
+  "editor.renderWhitespace": "none",
+  "editor.minimap.enabled": false,
+
+  "// --- ": "Save constantly so Live Server always shows what you typed.",
+  "files.autoSave": "onFocusChange",
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+
+  "// ----": "Format on save, but don't let it reflow your copy paragraphs.",
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "prettier.printWidth": 100,
+  "prettier.htmlWhitespaceSensitivity": "ignore",
+
+  "// -----": "A typo on an insurance page costs credibility. Check the words.",
+  "cSpell.enabled": true,
+  "cSpell.words": [
+    "Atkinson",
+    "Formspree",
+    "healthsherpa",
+    "HealthSherpa",
+    "Hyperlegible",
+    "Medigap",
+    "Newsreader",
+    "noindex",
+    "NPN",
+    "shiphelp",
+    "TPMO"
+  ],
+
+  "// ------": "Live Server opens the homepage, not whatever file you had focused.",
+  "liveServer.settings.root": "/",
+  "liveServer.settings.CustomBrowser": "chrome",
+
+  "// -------": "Search results stay readable — no node_modules noise to hide yet.",
+  "search.useIgnoreFiles": true,
+  "explorer.compactFolders": false
+}
